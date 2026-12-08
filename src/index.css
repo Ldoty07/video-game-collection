@@ -1,0 +1,69 @@
+:root {
+  --max: 70rem;
+  --text: #f0f0f0;
+  --bg: #16171d;
+  --bg-hover: #1a1c22;
+  --border: #2e303a;
+  --btn: #bbbeda;
+  --btn-hover: #a2a4c7;
+  --space1: 0.5rem;
+  --space2: 1rem;
+  --space3: 2rem;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1.1rem;
+  @media (max-width: 1024px) {
+    font-size: 1rem;
+  }
+}
+
+header {
+  border-bottom: 4px solid var(--border);
+}
+
+h1, h2, h3 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h1 {
+  font-size: 2rem;
+  text-align: center;
+  padding: var(--space2);
+  @media (max-width: 1024px) {
+    font-size: 1.7rem;
+  }
+}
+
+h2 {
+  font-size: 1.8rem;
+  @media (max-width: 1024px) {
+    font-size: 1.4rem;
+  }
+}
+
+h3 {
+  font-size: 1.5rem;
+  @media (max-width: 1024px) {
+    font-size: 1.2rem;
+  }
+}
+
+input {
+  width: 20rem;
+  margin-bottom: var(--space1);
+  @media (max-width: 1024px) {
+    width: 10rem;
+  }
+}
+
+textarea {
+  width: 20rem;
+  margin-bottom: var(--space1);
+  @media (max-width: 1024px) {
+    width: 10rem;
+  }
+}

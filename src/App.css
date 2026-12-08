@@ -1,0 +1,138 @@
+#container {
+  max-width: var(--max);
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+#searchArea {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: var(--space2);
+}
+
+#authBtns {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+#addGameArea {
+  margin-top: var(--space3);
+  border-top: 4px solid var(--border);
+  padding-bottom: var(--space3);
+}
+
+.addGame {
+  padding-top: var(--space1);
+}
+
+#gameDashboard {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding-bottom: var(--space3);
+  border-bottom: 4px solid var(--border);
+}
+
+.gameCard {
+  border: 2px solid var(--border);
+  border-radius: 0.5rem;
+  width: 20rem;
+  margin-right: var(--space2);
+  margin-bottom: var(--space1);
+  padding: var(--space2);
+  cursor: pointer;
+  @media (max-width: 1024px) {
+    width: 15rem;
+  }
+}
+
+.gameCard:hover {
+  background-color: var(--bg-hover);
+}
+
+.gameCard.p {
+  font-size: 1rem;
+}
+
+.gameEditBtns {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+#reviewDashboard {
+  margin-top: var(--space3);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background-color: var(--border);
+  padding: var(--space2);
+}
+
+.reviewCard {
+  border: 1px solid var(--bg-hover);
+  border-radius: 1rem;
+  padding: var(--space1);
+  width: fit-content;
+  margin-bottom: var(--space1);
+}
+
+.reviewInputArea {
+  border-top: 2px solid var(--bg-hover);
+  padding-top: var(--space2);
+}
+
+#reviewInput {
+  margin-right: var(--space1);
+}
+
+.username {
+  font-weight: bold;
+}
+
+.btn {
+  background-color: var(--btn);
+  cursor: pointer;
+  margin-right: var(--space1);
+}
+
+.btn:hover {
+  background-color: var(--btn-hover);
+}
+
+#logOutBtn {
+  background-color: var(--btn);
+  cursor: pointer;
+  margin-right: var(--space1);
+}
+
+#logOutBtn:hover {
+  background-color: var(--btn-hover);
+}
+
+.closeBtn {
+  background-color: var(--btn);
+  cursor: pointer;
+  margin-left: var(--space3);
+  height: 2rem;
+  margin-top: 1rem;
+}
+
+.closeBtn:hover {
+  background-color: var(--btn-hover);
+}
+
+.hidden {
+  display: none;
+}
+
+.visible {
+  display: inherit;
+}
+
+.msgContainer {
+  display: flex;
+  flex-direction: row;
+}
