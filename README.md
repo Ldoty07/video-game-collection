@@ -1,16 +1,30 @@
-# React + Vite
+This app allows users to browse a list of video games and their reviews. Users can add, edit, and delete games, but they must have an account and be logged in to make changes or write reviews.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Technology stack
+  Vite
+  React
+  Postgres Supabase database
 
-Currently, two official plugins are available:
+Features
+  Login
+  Sign up
+  Browse games
+  View reviews
+  Add games
+  Write reviews
+  Edit games
+  Delete games
+  Search for games
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Setup and Installation for running locally
 
-## React Compiler
+First, download all the raw files from the repo. Open the folder they were downloaded to, create a new file called .env.local and paste this into it:
+  VITE_SUPABASE_URL=https://qahefzpumrglvaxqnshe.supabase.co
+  VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_9eIPxk8MGh5zDOxXPZ3yng_7JYhCG7r
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Now, open command prompt, navigate to the folder they were downloaded to, and run these commands:
+  npm install
+  npm install @supabase/supabase-js
+  npm run dev
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This should create a link that takes you to the local app. It should look something like this: http://localhost:5173/
